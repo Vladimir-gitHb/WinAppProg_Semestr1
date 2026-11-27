@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "G5qLjHHYYAM=",
+  "dgSpecHash": "hcKV2RDUV4E=",
   "success": true,
-  "projectFilePath": "E:\\practica 3\\WinFormsCommision1\\WinFormsCommision1\\WinFormsCommision1.csproj",
+  "projectFilePath": "C:\\Users\\V.D.Timofeenko\\Desktop\\winappProg\\WinAppProg_Semestr1\\WinFormsCommision1\\WinFormsCommision1.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\V.D.Timofeenko\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\V.D.Timofeenko\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\6.0.0\\microsoft.bcl.asyncinterfaces.6.0.0.nupkg.sha512",

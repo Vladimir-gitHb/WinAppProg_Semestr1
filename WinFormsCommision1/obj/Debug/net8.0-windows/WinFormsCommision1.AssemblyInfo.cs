@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WinFormsCommision1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+52aaa8f9da922e6a4472b8b83c545c0839fe5f09")]
 [assembly: System.Reflection.AssemblyProductAttribute("WinFormsCommision1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WinFormsCommision1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
