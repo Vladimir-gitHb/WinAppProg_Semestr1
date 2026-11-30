@@ -9,7 +9,28 @@ namespace WinFormsCommision1
         {
             InitializeComponent();
 
-
+            var applicants = new List<Applicant>()
+            {
+                new Applicant
+                {
+                    LastName = "Иванов",
+                    FirstName = "Иван",
+                    MiddleName = "Иванович",
+                    DateOfBirth = "21.05.2003",
+                    PhoneNumber = "1234567890",
+                    Email = "example@mail.com"
+                },
+                new Applicant
+                {
+                    LastName = "Петров",
+                    FirstName = "Петр",
+                    MiddleName = "Петрович",
+                    DateOfBirth = "21.04.2004",
+                    PhoneNumber = "2345678901",
+                    Email = "example1@mail.com"
+                }
+            };
+            dataGridViewCommision.DataSource = applicants;
         }
         public void ApplicantCreate()
         {
@@ -66,6 +87,22 @@ namespace WinFormsCommision1
                     context.SaveChanges();
                 }
             }
+        }
+
+        private void groupBox1_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Найти_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void buttonAdd_Click(object sender, EventArgs e)
+        {
+            var form = new FormApplicantAdd();
+            form.Show();
         }
     }
 }

@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\WIN-AMD-PC\\Desktop\\winappProg_sem1\\WinAppProg_Semestr1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16A6E927-C5C0-49A2-B7AD-AC590F683CF2}|WinFormsCommision1\\WinFormsCommision1.csproj|c:\\users\\win-amd-pc\\desktop\\winappprog_sem1\\winappprog_semestr1\\winformscommision1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16A6E927-C5C0-49A2-B7AD-AC590F683CF2}|WinFormsCommision1\\WinFormsCommision1.csproj|solutionrelative:winformscommision1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16A6E927-C5C0-49A2-B7AD-AC590F683CF2}|WinFormsCommision1\\WinFormsCommision1.csproj|c:\\users\\win-amd-pc\\desktop\\winappprog_sem1\\winappprog_semestr1\\winformscommision1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16A6E927-C5C0-49A2-B7AD-AC590F683CF2}|WinFormsCommision1\\WinFormsCommision1.csproj|solutionrelative:winformscommision1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16A6E927-C5C0-49A2-B7AD-AC590F683CF2}|WinFormsCommision1\\WinFormsCommision1.csproj|c:\\users\\win-amd-pc\\desktop\\winappprog_sem1\\winappprog_semestr1\\winformscommision1\\formapplicantadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16A6E927-C5C0-49A2-B7AD-AC590F683CF2}|WinFormsCommision1\\WinFormsCommision1.csproj|solutionrelative:winformscommision1\\formapplicantadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16A6E927-C5C0-49A2-B7AD-AC590F683CF2}|WinFormsCommision1\\WinFormsCommision1.csproj|c:\\users\\win-amd-pc\\desktop\\winappprog_sem1\\winappprog_semestr1\\winformscommision1\\formapplicantadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16A6E927-C5C0-49A2-B7AD-AC590F683CF2}|WinFormsCommision1\\WinFormsCommision1.csproj|solutionrelative:winformscommision1\\formapplicantadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\WIN-AMD-PC\\Desktop\\winappProg_sem1\\WinAppProg_Semestr1\\WinFormsCommision1\\Form1.cs",
+              "RelativeDocumentMoniker": "WinFormsCommision1\\Form1.cs",
+              "ToolTip": "C:\\Users\\WIN-AMD-PC\\Desktop\\winappProg_sem1\\WinAppProg_Semestr1\\WinFormsCommision1\\Form1.cs",
+              "RelativeToolTip": "WinFormsCommision1\\Form1.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAIwGgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T17:37:16.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormApplicantAdd.cs",
+              "DocumentMoniker": "C:\\Users\\WIN-AMD-PC\\Desktop\\winappProg_sem1\\WinAppProg_Semestr1\\WinFormsCommision1\\FormApplicantAdd.cs",
+              "RelativeDocumentMoniker": "WinFormsCommision1\\FormApplicantAdd.cs",
+              "ToolTip": "C:\\Users\\WIN-AMD-PC\\Desktop\\winappProg_sem1\\WinAppProg_Semestr1\\WinFormsCommision1\\FormApplicantAdd.cs",
+              "RelativeToolTip": "WinFormsCommision1\\FormApplicantAdd.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T17:37:05.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormApplicantAdd.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\WIN-AMD-PC\\Desktop\\winappProg_sem1\\WinAppProg_Semestr1\\WinFormsCommision1\\FormApplicantAdd.cs",
+              "RelativeDocumentMoniker": "WinFormsCommision1\\FormApplicantAdd.cs",
+              "ToolTip": "C:\\Users\\WIN-AMD-PC\\Desktop\\winappProg_sem1\\WinAppProg_Semestr1\\WinFormsCommision1\\FormApplicantAdd.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WinFormsCommision1\\FormApplicantAdd.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T17:31:45.774Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\WIN-AMD-PC\\Desktop\\winappProg_sem1\\WinAppProg_Semestr1\\WinFormsCommision1\\Form1.cs",
+              "RelativeDocumentMoniker": "WinFormsCommision1\\Form1.cs",
+              "ToolTip": "C:\\Users\\WIN-AMD-PC\\Desktop\\winappProg_sem1\\WinAppProg_Semestr1\\WinFormsCommision1\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WinFormsCommision1\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T17:31:42.59Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
