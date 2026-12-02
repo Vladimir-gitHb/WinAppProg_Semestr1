@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using WinFormsCommision1.Data;
+using Application = System.Windows.Forms.Application;
 
 namespace WinFormsCommision1
 {
@@ -103,6 +104,11 @@ namespace WinFormsCommision1
         {
             var form = new FormApplicantAdd();
             form.Show();
+        }
+
+        private void ‚˚ıÓ‰ToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
         }
     }
 }
